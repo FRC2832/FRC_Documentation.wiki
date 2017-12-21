@@ -1,0 +1,4 @@
+# Adding an Image to a Page
+Click the Image button (![Image Icon](https://github.com/FRC2832/FRC_Documentation/blob/master/wiki_img/Github_Img.PNG)) in the toolbox above the edit window.  It will ask for a Image URL (where it can link to an image) and an Alt Text (what the browser displays if the image is missing).  Fill in these fields, and it will insert the code in your editor.
+
+For image hosting, you can use this code repository to store the images.  Check in the image in the wiki_img folder inside this repository, then create a link to it.  It should be in the format (note the change to blob) https\://github.com/FRC2832/FRC_Documentation/**blob**/master/wiki_img/[image name].
