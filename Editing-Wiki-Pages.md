@@ -5,6 +5,7 @@ For image hosting, you can use this code repository to store the images.  Check 
 
 # Adding a Link to a page
 Click the link button in the toolbox.  It will ask for link text (what you want it to display) and URL (what web page you want to display).  If you are linking to a Wiki Page, the URL text can just be the short name of the page (replacing spaces with dashes, like Editing-Wiki-Pages for this page. 
+
 [This page link](Editing-Wiki-Pages)
 
 # Escaping Characters
